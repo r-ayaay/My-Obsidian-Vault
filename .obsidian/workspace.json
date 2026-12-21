@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Career/Career Development & Upskilling Roadmap (Dec 2026–Dec 2027).md",
+                "file": "Notes/Agentic Coding.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Career Development & Upskilling Roadmap (Dec 2026–Dec 2027)"
+              "title": "Agentic Coding"
+            }
+          },
+          {
+            "id": "bbef448444e682ea",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Career/General/APIs vs Frameworks vs Libraries.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "APIs vs Frameworks vs Libraries"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -55,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "agentic",
+                "query": "Prompt Engineer",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -99,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Career/Career Development & Upskilling Roadmap (Dec 2026–Dec 2027).md",
+                "file": "Career/General/APIs vs Frameworks vs Libraries.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -188,43 +203,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "2410978a2fb9e744",
+  "active": "bbef448444e682ea",
   "lastOpenFiles": [
-    "Career/AI/Vibe Coding.md",
-    "Career/AI/Agents.md",
-    "Recipes/Snacks/Overnight Oats.md",
-    "Career/LeetCode/1. Two Sum.md",
-    "Notes/Agentic Coding.md",
-    "Career/Job Listings.md",
-    "Career/Career Development & Upskilling Roadmap (Nov 2026–Jul 2027).md",
     "Career/Career Development & Upskilling Roadmap (Dec 2026–Dec 2027).md",
     "Notes/Job Requirements.md",
-    "Notes/(SSE) Server Sent Events.md",
-    "Notes/Front-end & UI Component Methodologies.md",
-    "Notes/AI Replacing Developers.md",
-    "Notes/create a link.md",
-    "Career/AI/Skills.md",
-    "Career/AI/Core AI Skills.md",
-    "Notes/(SDD)  Spec Driven Development.md",
-    "Career/Development/Growing As A Developer.md",
-    "Career/Interview/Typescript.md",
-    "Career/Interview/Technical Interview Script.md",
-    "Career/Interview/Javascript.md",
-    "Career/Interview/Interview Notes.md",
-    "Career/Interview/Final Interview.md",
-    "Career/Interview/Javascript Questions.md",
-    "Notes/Untitled.md",
-    "Notes/Prompt Engineering.md",
-    "Notes/Generative AI.md",
+    "Career/General/Starting Projects.md",
+    "Career/General/Incident Management.md",
+    "Career/General/XML.md",
+    "Career/General/Regular Expressions.md",
+    "Career/General/Javascript vs Laravel.md",
+    "Career/General/Clean Architecture.md",
+    "Career/General/APIs vs Frameworks vs Libraries.md",
+    "Career/DevOps/Syncthing Guide.md",
+    "Career/DevOps/VI Cheat Sheet.md",
+    "Career/DevOps/Mac Commands and Shortcuts.md",
+    "Career/DevOps/SSH.md",
+    "Career/DevOps/Bash.md",
+    "Career/DevOps/Protecting Github Commits.md",
+    "Career/DevOps/Github Workflows.md",
+    "Career/DevOps/Github Actions.md",
+    "Career/DevOps/Git commands.md",
+    "Career/DevOps/Cronjobs.md",
+    "Career/DevOps/Docker.md",
+    "Career/DevOps/CICD.md",
+    "Career/Database/Mysql access in cmd with docker.md",
+    "Career/Database/SQL Queries.md",
+    "Career/Frontend/Trends to Avoid From Your Website.md",
+    "Career/Frontend/UI Hacks & Designs.md",
+    "Career/Frontend/Document Object Model.md",
+    "Career/General",
+    "Career/DevOps",
+    "Career/Database",
+    "Career/Frontend",
+    "Career/Backend",
     "Recipes/Snacks",
     "Recipes/Meals",
     "Recipes",
     "Career/Interview",
-    "Career/Daily Standups (FST)",
-    "Career/LeetCode",
-    "Career/AI",
-    "Notes/Finalizing",
-    "Career",
-    "Career/Development"
+    "Career/FST"
   ]
 }

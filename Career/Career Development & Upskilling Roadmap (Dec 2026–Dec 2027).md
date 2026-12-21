@@ -179,9 +179,11 @@ Security note: wire GitHub Actions to AWS using OIDC role assumption (`aws-actio
 
 ## Portfolio project: a spaced-repetition study platform API
 
-Why this project, not another CRUD clone: a todo-list or e-commerce clone is oversaturated and proves nothing. A spaced-repetition backend (the engine behind Anki/Bunpro) forces real engineering decisions — concurrency-safe scheduling, idempotent APIs, multi-tenant isolation, background jobs, rate limiting — and it's a system you'll actually use for your own JLPT study, so you'll have genuine opinions about it in an interview instead of reciting a tutorial.
+Why this project, not another CRUD clone: a todo-list or e-commerce clone is oversaturated and proves nothing. A spaced-repetition backend (the engine behind Anki/Bunpro) forces real engineering decisions — concurrency-safe scheduling, idempotent APIs, multi-tenant isolation, background jobs, rate limiting.
 
-Core domain: users create decks of cards (front/back text); a review endpoint grades a card (again/hard/good/easy) and the service recalculates its next-review date using a spaced-repetition algorithm (SM-2 is well documented and good enough — don't reinvent FSRS). Multi-user from day one.
+**The actual motivation (settled Dec 21, 2026):** build it for Bisaya vocabulary/phrase decks, not Japanese. Raymond already uses an existing SRS tool and had previously just copied interval/repetition settings from a Google search without understanding them — rebuilding the actual scheduling algorithm (not configuring someone else's) is the point. Bisaya also has few SRS-specific resources online compared to Japanese, so this doubles as a genuine passion project with real personal utility, not just portfolio padding. Japanese/JLPT study keeps using existing tools (Anki, Bunpro) per the Japanese study roadmap above — this project isn't trying to serve both.
+
+Core domain: users create decks of cards (front/back text — e.g. a Bisaya word/phrase and its meaning); a review endpoint grades a card (again/hard/good/easy) and the service recalculates its next-review date using a spaced-repetition algorithm (SM-2 is well documented and good enough — don't reinvent FSRS). Multi-user from day one.
 
 ### Milestone 1 — Core Spring Boot REST API
 

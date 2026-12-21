@@ -4,9 +4,11 @@
 **Tags:** #AI
 **Date:** 12-18-2026
 
-
+---
 
 "Agentic" describes a loop, not a model. It means a system is operating by repeatedly observing → deciding its own next action → acting (via tools) → observing the result, and continuing that cycle on its own until the goal is met — instead of a human prompting it once per step.
+
+**Agentic engineering** is ==a disciplined software development practice where AI agents plan, write, test, and iterate on scoped tasks while human engineers own the architecture, specs, verification, and final approval==
 
 **Concrete software example**, 
 
