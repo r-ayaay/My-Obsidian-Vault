@@ -4,6 +4,8 @@
 **Tags:** #development #AI #development-approach
 **Date:** 12-04-2026
 
+"Vibe coding" (Karpathy's term) is defined by the human's posture: loose prompting, accepting output without reading or understanding it, judging correctness by "it ran / it looks right." The main idea of this concept is the _lack of scrutiny_
+
 ## What is Vibe Coding
 Vibe coding is a software development practice where you describe what you want in plain language and let AI generate, refine, and debug the code for you.
 
@@ -72,5 +74,9 @@ A few extra angles worth internalizing once you can actually read a diff:
 - **Context window discipline scales directly with blast radius.** A sub-agent scoped to one file and one task is much safer to let run semi-autonomously than one agent with access to your whole repo, your shell, and your database credentials. Narrow the scope before you widen the autonomy.
 - **Rollback and observability aren't optional once you're agentic.** If an agent can run commands or touch state (not just emit text), you want version control discipline, logs of what it actually did, and an easy way to revert — the same instincts you'd want for any teammate with write access to production.
 
+## Vibe Coding vs. Agentic Coding — not actually opposite ends of one spectrum
+The "Agentic Coding — Characteristics" and "Summary" sections above frame this as a single spectrum of trust/review, which holds as a rule of thumb — but worth being precise about: **agentic** describes *how* work executes (an autonomous observe→act→observe loop using tools, vs. a single prompt-response), while **vibe coding** describes *ungoverned + unreviewed* output regardless of how it was produced. You can vibe code with a single non-agentic prompt (old-school "paste this code, never read it"), and you can run a fully agentic loop with rigorous review and a spec it's checked against (the opposite of vibing). What strips the "agentic" safety net specifically is removing governance and review from the loop — at that point it isn't a new failure mode, it's vibe coding at agent speed, touching more of the codebase per human glance. See [[Agentic Coding]] for the full breakdown.
+
 ## Related
 [[(TDD) Test Driven Development]]
+[[Agentic Coding]]

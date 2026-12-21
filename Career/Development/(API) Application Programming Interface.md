@@ -13,7 +13,7 @@ There are two primary ways of computers can receive and transmit data.
 
 The keyword here is the `INTERFACE` part of API: it's a way one thing interacts with another. Take "UI" (User Interface) — it lets us interact with an application through what's displayed on the screen, like buttons and text fields. An API is the same idea, except the interaction happens through a program/code instead of buttons.
 
-An API is a **[[Contract]]** that lets two systems communicate without needing to know each other's internal implementation.
+An API is a **[[Contract]]** that lets two systems, usually the application and a remote server, communicate without needing to know each other's internal implementation. When you use an API you're making a request to a server, asking it to do something or give back some data. but that request has to go somewhere specific, it needs an address, and that address is called an **[[Endpoint]]**.
 
 The key idea is separation of concerns — the frontend doesn't need to know how the backend processes a request internally, like which service or database call it makes. It only needs to know the contract: the URL, the HTTP method, the request format, and the response format.
 
@@ -40,8 +40,3 @@ See also: [[Contract]]
 "I understand what a contract is but I can't explain it."
 
 Here's a simple way to say it that doesn't require any jargon:
-
-
-
-## Related
-[[Endpoint]]

@@ -10,6 +10,7 @@ Example — `.claude/skills/pr-review/SKILL.md`:
 ---
 name: pr-review
 description: Reviews pull requests for code quality. Use when reviewing PRs or checking code changes
+disable-model-invocation: false
 ---
 
 When reviewing code check for:
@@ -22,6 +23,7 @@ When reviewing code check for:
 blah blah blah
 ```
 
+`disable-model-invocation: true` is a frontmatter flag used in AI coding-agent skills (originating in Claude Code) that stops the model from automatically triggering a skill on its own, making it manual-only. *By default it is false*
 ## How Claude picks a skill
 The `description` field is what Claude matches against. When you make a request, Claude compares it against every available skill's description and activates the ones that match.
 

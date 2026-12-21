@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "d9a354e175194eb9",
+        "id": "3155f15399e27e7d",
         "type": "tabs",
         "children": [
           {
-            "id": "135959f4327cb6ce",
+            "id": "2410978a2fb9e744",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Career/Career Development & Upskilling Roadmap (Dec 2026–Dec 2027).md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Career Development & Upskilling Roadmap (Dec 2026–Dec 2027)"
             }
           }
         ]
@@ -51,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "agentic",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -95,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Notes/Core AI Skills.md",
+                "file": "Career/Career Development & Upskilling Roadmap (Dec 2026–Dec 2027).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -184,40 +188,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "135959f4327cb6ce",
+  "active": "2410978a2fb9e744",
   "lastOpenFiles": [
-    "Notes/(DDD) Domain Driven Development.md",
-    "Career/AI/Skills.md",
-    "Career/AI/Agents.md",
-    "Notes/Quotes.md",
-    "Notes/(SSE) Server Sent Events.md",
-    "Career/Daily Standups (FST)/2023-10-20.md",
-    "Career/Daily Standups (FST)/Public Key Infrastructure.md",
-    "Career/Development/Growing As A Developer.md",
-    "Career/LeetCode/1. Two Sum.md",
-    "Notes/Open Spec.md",
-    "Notes/T3 Code.md",
-    "Notes/Tests.md",
-    "Notes/Tips.md",
-    "Notes/Kotlin.md",
-    "Notes/Gherkin.md",
-    "Notes/Agentic Coding.md",
-    "Notes/Front-end & UI Component Methodologies.md",
-    "Career/Development/Endpoint.md",
-    "Notes/Chrome DevTools.md",
-    "Notes/(MCP) Model Context Protocol.md",
-    "Career/Development/(API) Application Programming Interface.md",
-    "Career/Development/Contract.md",
-    "Career/AI/Core AI Skills.md",
-    "Career/Development/(TDD) Test Driven Development.md",
     "Career/AI/Vibe Coding.md",
-    "Notes/(API) Application Programing Interface.md",
+    "Career/AI/Agents.md",
+    "Recipes/Snacks/Overnight Oats.md",
+    "Career/LeetCode/1. Two Sum.md",
+    "Notes/Agentic Coding.md",
+    "Career/Job Listings.md",
+    "Career/Career Development & Upskilling Roadmap (Nov 2026–Jul 2027).md",
+    "Career/Career Development & Upskilling Roadmap (Dec 2026–Dec 2027).md",
+    "Notes/Job Requirements.md",
+    "Notes/(SSE) Server Sent Events.md",
+    "Notes/Front-end & UI Component Methodologies.md",
+    "Notes/AI Replacing Developers.md",
+    "Notes/create a link.md",
+    "Career/AI/Skills.md",
+    "Career/AI/Core AI Skills.md",
+    "Notes/(SDD)  Spec Driven Development.md",
+    "Career/Development/Growing As A Developer.md",
+    "Career/Interview/Typescript.md",
+    "Career/Interview/Technical Interview Script.md",
+    "Career/Interview/Javascript.md",
+    "Career/Interview/Interview Notes.md",
+    "Career/Interview/Final Interview.md",
+    "Career/Interview/Javascript Questions.md",
+    "Notes/Untitled.md",
+    "Notes/Prompt Engineering.md",
+    "Notes/Generative AI.md",
+    "Recipes/Snacks",
+    "Recipes/Meals",
+    "Recipes",
+    "Career/Interview",
+    "Career/Daily Standups (FST)",
     "Career/LeetCode",
     "Career/AI",
     "Notes/Finalizing",
     "Career",
-    "Career/Development",
-    "Templates",
-    "Notes"
+    "Career/Development"
   ]
 }
